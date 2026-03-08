@@ -1,0 +1,8 @@
+*.pem
+*.log
+deployment-*.log
+.DS_Store
+*.swp
+*.swo
+*~
+.env
